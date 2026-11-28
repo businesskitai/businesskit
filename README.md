@@ -62,6 +62,7 @@ Every profile connects to its own Turso (SQLite) database. Your business data li
 
 - Bug reports and issues: [GitHub Issues](https://github.com/businesskitai/businesskit/issues)
 - Product updates and announcements: [businesskit.io](https://businesskit.io)
+- If you have a big idea you'd like us to consider, feel free to [open a discussion](https://github.com/businesskitai/businesskit/discussions) about it.
 
 ## License
 
